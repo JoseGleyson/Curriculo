@@ -61,6 +61,37 @@
       background-color: #1B365D;
       color: #FFFFFF;
       border-color: #1B365D;
+    }
+
+    .badge-dev {
+      background-color: #F0F9FF;
+      color: #0369A1;
+      border: 1px solid #BAE6FD;
+    }
+
+    /* Timeline vertical limpa */
+    .timeline-item {
+      position: relative;
+      padding-left: 1.75rem;
+      border-left: 2px solid #CBD5E1;
+    }
+
+    .timeline-item:last-child {
+      border-left-color: transparent;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -0.5625rem;
+      top: 0.25rem;
+      width: 1rem;
+      height: 1rem;
+      border-radius: 9999px;
+      background-color: var(--navy-primary);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 0 0 2px var(--navy-secondary);
+    }
+
     /* Regras de impressão otimizadas para folha A4 (2 páginas limpas sem blocos isolados) */
     @media print {
       @page {
@@ -157,7 +188,7 @@
   <div class="no-print max-w-5xl mx-auto mb-4 flex flex-wrap items-center justify-between gap-3">
     <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-600 bg-white px-3.5 py-2 rounded-xl shadow-sm border border-slate-200">
       <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-      <span>Disponível para oportunidades em <strong>Infraestrutura, Redes & Cloud</strong></span>
+      <span>Disponível para oportunidades em <strong>Infraestrutura, Redes & Cloud (N1/N2/N3)</strong></span>
     </div>
 
     <div class="flex items-center gap-2 ml-auto">
@@ -192,7 +223,7 @@
       <div class="hidden sm:block absolute top-0 right-0 w-64 h-full bg-gradient-to-l from-[#2B547E]/40 to-transparent pointer-events-none"></div>
 
       <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-        <div>
+        <div class="min-w-0 flex-1">
           <span class="inline-block text-xs font-semibold uppercase tracking-widest text-sky-200 bg-white/10 px-3 py-1 rounded-full mb-3">
             Currículo Profissional • Tecnologia da Informação
           </span>
@@ -259,11 +290,11 @@
           </h2>
         </div>
         <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed text-justify">
-          Profissional de Tecnologia da Informação com <strong>quase 10 anos de experiência consolidada (níveis N1, N2 e N3)</strong> em Infraestrutura, Administração de Redes, Servidores (Windows Server e Cloud Azure) e Governança de TI. Histórico comprovado como responsável técnico e estrutural por ambientes corporativos, atuando desde a arquitetura física (implantação de racks e cabeamento estruturado) até a gestão de ambientes híbridos, segurança da informação e administração avançada de Microsoft 365 Standard e Google Workspace. Forte perfil analítico e visão de negócios, com experiência em negociação de contratos, migração de telefonia e arquivos para nuvem, implantação de links dedicados e automação de processos com C#/.NET e Inteligência Artificial.
+          Profissional de Tecnologia da Informação com <strong>quase 10 anos de experiência consolidada</strong> em Infraestrutura, Suporte Técnico (N1, N2 e N3), Administração de Redes, Servidores (Windows Server e Cloud Azure) e Governança de TI. Histórico comprovado como responsável técnico e estrutural por ambientes corporativos, atuando desde a arquitetura física (implantação de racks e cabeamento estruturado) até a gestão de ambientes híbridos, segurança da informação e administração avançada de Microsoft 365 Standard e Google Workspace. Forte perfil analítico e visão de negócios, com experiência em negociação de contratos, migração de telefonia e arquivos para nuvem, implantação de links dedicados e automação de processos com C#/.NET e Inteligência Artificial.
         </p>
       </section>
 
-      <!-- SEÇÃO 2: PRINCIPAIS COMPETÊNCIAS (DOMÍNIO CONSOLIDADO) -->
+      <!-- SEÇÃO 2: PRINCIPAIS COMPETÊNCIAS -->
       <section class="section-block">
         <div class="flex items-center justify-between border-b-2 border-[#1B365D] pb-2 mb-4">
           <div class="flex items-center gap-2.5">
@@ -271,81 +302,55 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
             </svg>
             <h2 class="text-base sm:text-lg font-bold uppercase tracking-wider text-navy-primary">
-              Principais Competências (Domínio Consolidado)
+              Principais Competências
             </h2>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <!-- Card 1 -->
-          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl p-4">
-            <h3 class="text-sm font-bold text-navy-primary flex items-center gap-2 mb-2.5">
-              <span class="w-2 h-2 rounded-full bg-[#1B365D]"></span>
-              Infraestrutura & Servidores
-            </h3>
-            <p class="text-xs text-slate-600 mb-3 leading-relaxed">
-              Windows Server (Active Directory, GPO, DNS, DHCP, File Server), Virtualização (Hyper-V), Arquitetura Física (montagem de racks, cabeamento estruturado, CFTV e telefonia).
-            </p>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Windows Server</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Active Directory & GPO</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">DNS / DHCP</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Hyper-V</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Cabeamento Estruturado</span>
-            </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Office 365</span>
           </div>
 
-          <!-- Card 2 -->
-          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl p-4">
-            <h3 class="text-sm font-bold text-navy-primary flex items-center gap-2 mb-2.5">
-              <span class="w-2 h-2 rounded-full bg-[#1B365D]"></span>
-              Cloud & Colaboração
-            </h3>
-            <p class="text-xs text-slate-600 mb-3 leading-relaxed">
-              Microsoft Azure (Máquinas Virtuais, Redes Virtuais, Backup em Nuvem, Entra ID/Azure AD), Reestruturação e Administração Avançada de Microsoft 365 Standard (Exchange, SharePoint, migração de arquivos) e Google Workspace corporativo.
-            </p>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Microsoft Azure</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Entra ID (Azure AD)</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Microsoft 365 Standard</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">SharePoint & Exchange</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Google Workspace</span>
-            </div>
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Google Workspace</span>
           </div>
 
-          <!-- Card 3 -->
-          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl p-4">
-            <h3 class="text-sm font-bold text-navy-primary flex items-center gap-2 mb-2.5">
-              <span class="w-2 h-2 rounded-full bg-[#1B365D]"></span>
-              Redes & Segurança
-            </h3>
-            <p class="text-xs text-slate-600 mb-3 leading-relaxed">
-              Roteamento de borda (DrayTek, MikroTik), VLANs, VPNs corporativas, Wi-Fi Corporativo (Ubiquiti UniFi), Segurança de Endpoint (Bitdefender GravityZone — gestão centralizada) e Monitoramento (Zabbix e Grafana).
-            </p>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">DrayTek & MikroTik</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">VLANs & VPNs</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Ubiquiti UniFi</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Bitdefender GravityZone</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Zabbix & Grafana</span>
-            </div>
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Infraestrutura e Servidores</span>
           </div>
 
-          <!-- Card 4 -->
-          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl p-4">
-            <h3 class="text-sm font-bold text-navy-primary flex items-center gap-2 mb-2.5">
-              <span class="w-2 h-2 rounded-full bg-[#1B365D]"></span>
-              Gestão, Suporte & Governança de TI
-            </h3>
-            <p class="text-xs text-slate-600 mb-3 leading-relaxed">
-              Experiência consolidada em suporte técnico N1, N2 e N3, gestão de orçamento e compras de TI, homologação de fornecedores terceirizados, links dedicados e telefonia em nuvem.
-            </p>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Suporte Consolidado N1/N2/N3</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Orçamento & Compras</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Gestão de Terceiros</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Telefonia em Nuvem</span>
-            </div>
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Cloud Microsoft Azure</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Redes e Segurança</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Gestão, Suporte e Governança de TI</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#2B547E] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Boa Comunicação</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#2B547E] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Atendimento ao Cliente</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#2B547E] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Trabalho em Equipe</span>
           </div>
         </div>
       </section>
@@ -418,11 +423,11 @@
               </span>
             </div>
             <ul class="list-disc list-outside ml-4 space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <li>Responsável integral pela operação, estabilidade e evolução da infraestrutura de TI da instituição (suporte N1, N2 e N3), atuando na sustentação de servidores locais (Windows Server) e em nuvem (Microsoft Azure VMs e rotinas de backup).</li>
-              <li>Reestruturação e implantação de contas <strong>Microsoft 365 Standard</strong>, otimizando custos de licenciamento junto a parceiros Microsoft (PHS Brasil) e migrando arquivos de servidores locais para o <strong>SharePoint</strong> para viabilizar o trabalho em home office.</li>
-              <li>Reestruturação da conectividade corporativa por meio da implantação de <strong>links dedicados</strong> de internet, configuração de roteadores de borda (DrayTek) e VPNs, eliminando gargalos no fluxo de trabalho.</li>
-              <li>Condução da migração e reestruturação da <strong>telefonia corporativa para nuvem</strong> em conjunto com fornecedores terceirizados, eliminando falhas recorrentes de comunicação.</li>
-              <li>Gestão completa da segurança de endpoints (Bitdefender GravityZone), laboratório de monitoramento (Zabbix e Grafana) e implantação de infraestrutura cabeada em novas salas, CFTV e compras de TI.</li>
+              <li>Responsável integral pelo suporte técnico (N1, N2 e N3) e sustentação de servidores locais (Windows Server — Active Directory, GPO, DNS, DHCP, File Server e virtualização Hyper-V) e em nuvem (Microsoft Azure VMs, Entra ID e rotinas de backup).</li>
+              <li>Administração avançada do ecossistema Microsoft 365 Standard (Exchange Online, SharePoint e gerenciamento de licenças), incluindo reestruturação de contratos e otimização de custos junto a parceiros Microsoft (PHS Brasil).</li>
+              <li>Reestruturação da conectividade corporativa por meio da contratação de links dedicados de internet e configuração de roteadores de borda (DrayTek, MikroTik), VLANs, VPNs e redes Wi-Fi corporativas (Ubiquiti UniFi).</li>
+              <li>Gestão completa da segurança de endpoints utilizando Bitdefender GravityZone, além da implantação de laboratório de monitoramento de ativos com Zabbix e Grafana.</li>
+              <li>Liderança na pesquisa, orçamento, compra de notebooks e equipamentos de rede e gestão de prestadores de serviços terceirizados (telefonia em nuvem, nobreaks, impressoras, CFTV e manutenção predial de rede).</li>
             </ul>
           </article>
 
@@ -432,7 +437,7 @@
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
               <div>
                 <h3 class="text-base font-bold text-navy-primary">
-                  Suporte Técnico / Infraestrutura (N1, N2 e N3)
+                  Suporte Técnico / Infraestrutura
                 </h3>
                 <p class="text-sm font-semibold text-navy-secondary">
                   Fundação de Apoio ao Desenvolvimento - UFPE (Fade-UFPE) <span class="text-slate-400 font-normal">• Recife, PE</span>
@@ -443,11 +448,35 @@
               </span>
             </div>
             <ul class="list-disc list-outside ml-4 space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <li>Atuação consolidada em suporte técnico presencial e remoto (N1, N2 e N3) para aproximadamente 120 usuários, assegurando alta disponibilidade das estações de trabalho e servidores.</li>
-              <li>Implantação de racks de telecomunicações com rede cabeada estruturada, certificação de pontos de rede e configuração de infraestrutura Wi-Fi corporativa.</li>
+              <li>Suporte técnico presencial e remoto (N1/N2) para aproximadamente 120 usuários, garantindo alta disponibilidade das estações de trabalho e continuidade operacional.</li>
+              <li>Execução de infraestrutura de rede física e lógica, incluindo montagem de racks, passagem e certificação de cabeamento estruturado e configuração de pontos de acesso Wi-Fi corporativo (Ubiquiti UniFi).</li>
               <li>Administração de contas e políticas no ambiente Google Workspace (Google Profissional) com domínio próprio, além de manutenção preventiva e corretiva de servidores e hardware.</li>
             </ul>
           </article>
+
+          <!-- Experiência 3: Consultoria -->
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+              <div>
+                <h3 class="text-base font-bold text-navy-primary">
+                  Consultor de Infraestrutura e Cloud
+                </h3>
+                <p class="text-sm font-semibold text-navy-secondary">
+                  Consultoria Independente em TI <span class="text-slate-400 font-normal">• Recife, PE</span>
+                </p>
+              </div>
+              <span class="inline-block self-start sm:self-center text-xs font-semibold text-navy-primary bg-[#EBF1F6] px-3 py-1 rounded-full">
+                Atuação Paralela / Projetos
+              </span>
+            </div>
+            <ul class="list-disc list-outside ml-4 space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <li>Implantação e migração de ambientes de arquivos corporativos para a nuvem utilizando Microsoft SharePoint, estruturando permissões e acessos remotos seguros para equipes em regime de home office.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
       <!-- SEÇÃO 5: PROJETOS DESENVOLVIDOS & ENTREGAS TÉCNICAS -->
       <section class="section-block">
         <div class="flex items-center gap-2.5 border-b-2 border-[#1B365D] pb-2 mb-4">
@@ -461,75 +490,49 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <!-- Projeto 1: Sistema de Documentação -->
-          <div class="project-card md:col-span-2 bg-[#F8FAFC] border-l-4 border-l-[#1B365D] border border-slate-200 rounded-xl p-4 sm:p-5">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <h3 class="text-sm sm:text-base font-bold text-navy-primary">
-                Sistema de Documentação de Infraestrutura de TI (Autoria e Desenvolvimento)
+          <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#1B365D] border border-slate-200 rounded-xl p-4">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
+              <h3 class="text-sm font-bold text-navy-primary">
+                Sistema de Documentação de Infraestrutura de TI
               </h3>
-              <span class="text-xs font-medium text-white bg-[#2B547E] px-2.5 py-0.5 rounded-md">
-                Software em Produção
+              <span class="text-[11px] font-semibold text-white bg-[#2B547E] px-2 py-0.5 rounded">
+                Em Produção
               </span>
             </div>
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mb-3">
-              Aplicação desenvolvida para centralizar e organizar o inventário, topologia e documentação técnica do setor de TI. Construída com backend em <strong>C# (.NET Web API)</strong>, persistência de dados em <strong>SQL Server</strong> e interface desktop em <strong>Windows Forms</strong> (com evolução em andamento para <strong>React</strong>).
+            <p class="text-xs text-slate-700 leading-relaxed mb-3">
+              Aplicação desenvolvida para centralizar e organizar o inventário, topologia e documentação técnica do setor de TI, construída com <strong>C# (.NET Web API)</strong>, <strong>SQL Server</strong> e <strong>Windows Forms</strong> (com evolução em andamento para <strong>React</strong>).
             </p>
             <div class="flex flex-wrap gap-1.5">
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">C#</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">.NET Web API</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">SQL Server</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">Windows Forms</span>
-              <span class="badge-tech text-[11px] font-medium px-2.5 py-0.5 rounded-md">React</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">C# / .NET Web API</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">SQL Server</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Windows Forms</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">React</span>
             </div>
           </div>
 
-          <!-- Projeto 2: SharePoint e Office 365 Standard -->
-          <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
+          <!-- Projeto 2: Migração SharePoint -->
+          <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#1B365D] border border-slate-200 rounded-xl p-4">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
               <h3 class="text-sm font-bold text-navy-primary">
-                Migração para SharePoint & Reestruturação Microsoft 365 Standard
+                Implantação e Migração para Microsoft SharePoint
               </h3>
               <span class="text-[11px] font-semibold text-navy-secondary bg-[#EBF1F6] px-2 py-0.5 rounded">
-                SECOVI-PE & Consultoria
+                Cloud & Home Office
               </span>
             </div>
-            <p class="text-xs text-slate-700 leading-relaxed">
-              Reestruturação e implantação de contas <strong>Office 365 Standard</strong> e migração completa de diretórios do servidor de arquivos local para o <strong>Microsoft SharePoint</strong>, garantindo acesso seguro, permissões granulares e continuidade operacional para equipes em regime de <strong>Home Office</strong>.
+            <p class="text-xs text-slate-700 leading-relaxed mb-3">
+              Migração completa de arquivos do servidor local (File Server) para o <strong>Microsoft SharePoint</strong>, estruturando bibliotecas, permissões de acesso e disponibilidade segura para usuários em regime de Home Office.
             </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">SharePoint</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Microsoft 365</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Migração de Arquivos</span>
+            </div>
           </div>
 
-          <!-- Projeto 3: Links Dedicados & Telefonia em Nuvem -->
+          <!-- Projeto 3: Bitdefender GravityZone -->
           <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
-              <h3 class="text-sm font-bold text-navy-primary">
-                Links Dedicados & Migração de Telefonia para Nuvem
-              </h3>
-              <span class="text-[11px] font-semibold text-navy-secondary bg-[#EBF1F6] px-2 py-0.5 rounded">
-                SECOVI-PE
-              </span>
-            </div>
-            <p class="text-xs text-slate-700 leading-relaxed">
-              Implantação de <strong>links dedicados</strong> para melhoria do fluxo de trabalho e estabilidade de VPNs, aliado à reestruturação completa da <strong>telefonia junto a terceiros para nuvem</strong>, eliminando falhas críticas de comunicação interna e externa.
-            </p>
-          </div>
-
-          <!-- Projeto 4: Racks e Cabeamento Estruturado -->
-          <div class="project-card md:col-span-2 bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
-              <h3 class="text-sm font-bold text-navy-primary">
-                Implantação de Racks com Rede Cabeada Estruturada & Expansão de Salas
-              </h3>
-              <span class="text-[11px] font-semibold text-navy-secondary bg-[#EBF1F6] px-2 py-0.5 rounded">
-                Fade-UFPE & SECOVI-PE
-              </span>
-            </div>
-            <p class="text-xs text-slate-700 leading-relaxed">
-              Projeto físico e lógico de infraestrutura de rede, contemplando a <strong>implantação de racks com cabeamento estruturado na Fade-UFPE</strong> e a <strong>implantação de infraestrutura cabeada em novas salas</strong> corporativas, com organização de patch panels, switches e certificação de pontos.
-            </p>
-          </div>
-
-          <!-- Projeto 5: Bitdefender GravityZone -->
-          <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
               <h3 class="text-sm font-bold text-navy-primary">
                 Implantação de Segurança Corporativa (Bitdefender GravityZone)
               </h3>
@@ -537,24 +540,74 @@
                 SECOVI-PE
               </span>
             </div>
-            <p class="text-xs text-slate-700 leading-relaxed">
-              Implantação completa do <strong>Bitdefender</strong> com <strong>portal centralizado de monitoramento</strong>, estruturando políticas granulares, regras de segurança e proteção proativa contra ameaças em todo o parque de estações e servidores.
+            <p class="text-xs text-slate-700 leading-relaxed mb-3">
+              Implantação e administração do portal centralizado de monitoramento de endpoints, definindo políticas e regras de segurança para proteção proativa das estações e servidores.
             </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Bitdefender GravityZone</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Políticas de Segurança</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Endpoint Protection</span>
+            </div>
           </div>
 
-          <!-- Projeto 6: Aquisição de Ativos & Gestão de Infraestrutura Crítica -->
+          <!-- Projeto 4: Office 365 Standard & Links Dedicados -->
           <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
               <h3 class="text-sm font-bold text-navy-primary">
-                Aquisição Estratégica de Ativos & Gestão de Manutenção Crítica
+                Reestruturação Microsoft 365 Standard & Links Dedicados
               </h3>
               <span class="text-[11px] font-semibold text-navy-secondary bg-[#EBF1F6] px-2 py-0.5 rounded">
                 SECOVI-PE
               </span>
             </div>
-            <p class="text-xs text-slate-700 leading-relaxed">
-              Pesquisa técnica, cotação e compra de <strong>notebooks e equipamentos de redes em geral</strong> junto a fornecedores com foco em qualidade e custo-benefício, além da <strong>gestão de manutenção de nobreaks e impressoras</strong> junto a empresas terceirizadas.
+            <p class="text-xs text-slate-700 leading-relaxed mb-3">
+              Reestruturação e implantação de contas <strong>Microsoft 365 Standard</strong> com otimização de licenciamento, aliada à implantação de links dedicados de internet para melhoria do fluxo de trabalho e estabilidade de VPNs.
             </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Office 365 Standard</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Links Dedicados</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Otimização de Custos</span>
+            </div>
+          </div>
+
+          <!-- Projeto 5: Telefonia para Nuvem -->
+          <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
+              <h3 class="text-sm font-bold text-navy-primary">
+                Modernização de Telefonia Corporativa para Nuvem
+              </h3>
+              <span class="text-[11px] font-semibold text-navy-secondary bg-[#EBF1F6] px-2 py-0.5 rounded">
+                SECOVI-PE
+              </span>
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed mb-3">
+              Reestruturação da telefonia corporativa em conjunto com prestadores especializados, migrando a operação para nuvem e eliminando falhas recorrentes de comunicação.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Telefonia em Nuvem</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">VoIP</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Gestão de Terceiros</span>
+            </div>
+          </div>
+
+          <!-- Projeto 6: Racks & Cabeamento Estruturado -->
+          <div class="project-card bg-[#F8FAFC] border-l-4 border-l-[#2B547E] border border-slate-200 rounded-xl p-4">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
+              <h3 class="text-sm font-bold text-navy-primary">
+                Implantação de Racks & Cabeamento Estruturado
+              </h3>
+              <span class="text-[11px] font-semibold text-navy-secondary bg-[#EBF1F6] px-2 py-0.5 rounded">
+                Fade-UFPE & SECOVI-PE
+              </span>
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed mb-3">
+              Montagem completa de racks de telecomunicações e rede cabeada estruturada na Fade-UFPE, além da implantação de infraestrutura cabeada em novas salas e gestão de ativos críticos (nobreaks e impressoras) no SECOVI-PE.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Montagem de Racks</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Cabeamento Estruturado</span>
+              <span class="badge-tech text-[11px] font-medium px-2 py-0.5 rounded-md">Infraestrutura Física</span>
+            </div>
           </div>
         </div>
       </section>
