@@ -175,6 +175,17 @@
         padding: 1px 6px !important;
       }
 
+      /* Ajustes para manter o PDF em 2 páginas */
+      .skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 0.3rem !important; }
+      .skills-grid .card-box { padding: 0.25rem 0.55rem !important; }
+      .skills-grid .card-box span { font-size: 8pt !important; }
+      .timeline-item { break-inside: auto !important; page-break-inside: auto !important; }
+      .timeline-item li { break-inside: avoid; }
+      .timeline-item > div { break-inside: avoid; break-after: avoid; }
+      .resume-body p, .resume-body li { font-size: 9pt !important; line-height: 1.32 !important; }
+      .resume-body li { margin-top: 0.15rem !important; }
+      .header-banner .flex-col.shrink-0 { flex-direction: row !important; flex-wrap: wrap; gap: 0.3rem 1rem !important; }
+
       a {
         text-decoration: none !important;
         color: inherit !important;
@@ -231,9 +242,7 @@
             JOSÉ GLEYSON DA SILVA
           </h1>
           <p class="mt-2 text-sm sm:text-base font-medium text-sky-100 leading-snug">
-            Analista de Infraestrutura de TI <span class="text-sky-300 mx-1">|</span>
-            Administrador de Redes e Sistemas <span class="text-sky-300 mx-1">|</span>
-            Analista de Cloud (Azure / Microsoft 365)
+            Analista de Infraestrutura de TI
           </p>
         </div>
 
@@ -290,7 +299,7 @@
           </h2>
         </div>
         <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed text-justify">
-          Profissional de Tecnologia da Informação com <strong>quase 10 anos de experiência consolidada</strong> em Infraestrutura, Suporte Técnico (N1, N2 e N3), Gerenciamento de Chamados (GLPI e Milvus), Administração de Redes, Servidores (Windows Server e Cloud Azure) e Governança de TI. Histórico comprovado como responsável técnico e estrutural por ambientes corporativos, atuando desde a arquitetura física (implantação de racks e cabeamento estruturado) até a gestão de ambientes híbridos, segurança da informação e administração avançada de Microsoft 365 Standard e Google Workspace. Forte perfil analítico e visão de negócios, com experiência em negociação de contratos, migração de telefonia e arquivos para nuvem, implantação de links dedicados e automação de processos com C#/.NET e Inteligência Artificial.
+          Analista de Infraestrutura de TI com <strong>quase 10 anos de experiência</strong> em suporte técnico (N1, N2 e N3), redes e servidores. Experiência com Windows Server, Active Directory, Microsoft 365, Microsoft Azure e redes corporativas (MikroTik e Ubiquiti UniFi). Certificado Azure Fundamentals (AZ-900) e Tecnólogo em Análise e Desenvolvimento de Sistemas.
         </p>
       </section>
 
@@ -307,40 +316,55 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="skills-grid grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
-            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Office 365</span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Windows Server e Active Directory</span>
           </div>
 
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
-            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Google Workspace</span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Microsoft Azure e Entra ID</span>
           </div>
 
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
-            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Infraestrutura e Servidores</span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Microsoft 365 e Google Workspace</span>
           </div>
 
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
-            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Cloud Microsoft Azure</span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Virtualização Hyper-V e Backup</span>
           </div>
 
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
-            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Redes e Segurança</span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Redes: MikroTik, DrayTek, VLAN e VPN</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Wi-Fi Ubiquiti UniFi</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Zabbix, Grafana e Bitdefender</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">GLPI e Milvus (Chamados)</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Linux (noções)</span>
           </div>
 
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
             <span class="text-xs sm:text-sm font-semibold text-navy-primary">Gestão, Suporte e Governança de TI</span>
-          </div>
-
-          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
-            <span class="w-2 h-2 rounded-full bg-[#1B365D] shrink-0"></span>
-            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Gerenciamento de Chamados (GLPI e Milvus)</span>
           </div>
 
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
@@ -356,6 +380,11 @@
           <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-[#2B547E] shrink-0"></span>
             <span class="text-xs sm:text-sm font-semibold text-navy-primary">Trabalho em Equipe</span>
+          </div>
+
+          <div class="card-box bg-[#F8FAFC] border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#2B547E] shrink-0"></span>
+            <span class="text-xs sm:text-sm font-semibold text-navy-primary">Negociação com Fornecedores</span>
           </div>
         </div>
       </section>
